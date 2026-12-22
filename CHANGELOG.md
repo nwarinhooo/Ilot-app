@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+- The notch moves and closes the way it did before 1.2.2, without the extra delay.
+- It still opens where you left it.
+
 ## 1.2.2
 - Going back to Home from a taller page no longer closes the notch.
 - The notch opens where you left it. Music comes first only when it has just started.
