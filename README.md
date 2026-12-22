@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/ed405f7d-2961-474a-b1c4-4146c7d533da
 
 Step 2 is needed because Ilot is an internal app that Apple has not notarized. macOS asks only the first time you install it. Only install a file that comes from this page.
 
-**Updating:** Ilot tells you when a new version is out. Click **Update now**: it installs itself and opens again. Your settings and permissions are kept. If you have version 1.0 or 1.1, download the app once more from here; after that, updates are automatic.
+**Updating:** Ilot tells you when a new version is out. Click **Update now**: it installs itself and opens again. Your settings and permissions are kept. If your version is older than 1.2.1, download the app once more from here; after that, updates are automatic.
 
 ## What it does
 
