@@ -16,6 +16,8 @@ macOS 15 or later · Apple silicon and Intel · 7 languages
 
 ## Watch the video, with sound
 
+https://github.com/user-attachments/assets/ed405f7d-2961-474a-b1c4-4146c7d533da
+
 <sub><a href="docs/ilot-en.mp4?raw=true">Download the video in full quality</a></sub>
 
 ## Install in three steps
