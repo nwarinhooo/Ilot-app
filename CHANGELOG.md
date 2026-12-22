@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2
+- Going back to Home from a taller page no longer closes the notch.
+- The notch opens where you left it. Music comes first only when it has just started.
+- "Open when the Mac starts" now says what to do if macOS refuses.
+
 ## 1.2.1
 - Safer updates: Ilot can now be published from another Mac if needed.
 
