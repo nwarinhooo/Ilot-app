@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5
+- The notch always opens on Home. If you dropped files on it, it opens on your files.
+- To open on the music instead, turn it on in Settings, Music.
+
 ## 1.2.4
 - The notch moves and closes the way it did before 1.2.2, without the extra delay.
 - It still opens where you left it.
