@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.6
+- Files: the ones you select are now outlined.
+- Select several with Command, Shift, Command A, or by drawing a frame around them.
+- Drag, convert, compress, send or remove the whole selection at once.
+
 ## 1.2.5
 - The notch always opens on Home. If you dropped files on it, it opens on your files.
 - To open on the music instead, turn it on in Settings, Music.
