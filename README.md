@@ -51,7 +51,7 @@ Step 2 is needed because Ilot is an internal app that Apple has not notarized. m
 </tr>
 </table>
 
-Also: sound and brightness shown in the notch instead of the macOS display, wellness counters, clipboard history, translation, Bluetooth batteries, system stats, pull requests, Claude Code sessions.
+Also: sound and brightness shown in the notch instead of the macOS display, wellness counters, clipboard history, calculator, translation, Bluetooth batteries, system stats, pull requests, Claude Code sessions.
 
 ## Permissions
 

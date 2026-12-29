@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.7
+- New: a calculator, in the bar at the bottom. Click the keys or type on the keyboard.
+- It keeps your last calculations. Click a result to use it again.
+
 ## 1.2.6
 - Files: the ones you select are now outlined.
 - Select several with Command, Shift, Command A, or by drawing a frame around them.
